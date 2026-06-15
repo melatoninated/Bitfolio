@@ -1,0 +1,54 @@
+# Local/private configuration
+/includes/config.php
+/includes/config.local.php
+/.env
+/.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs, temporary files, and local backups
+*.log
+error_log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+tmp/
+temp/
+cache/
+backup/
+backups/
+
+# Local archives and database dumps that are not the required export
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# Private keys/certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+*.ppk
+
+# Uploaded files that should not be committed
+/assets/img/uploads/
