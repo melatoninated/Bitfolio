@@ -103,10 +103,18 @@ Screenshot tampilan aplikasi disimpan di folder `screenshots/`.
 | Halaman | File |
 |---|---|
 | Beranda | ![Beranda](screenshots/beranda.png) |
-| Daftar game | ![Daftar game](screenshots/daftar-game.png) |
-| Form tambah game | ![Form tambah game](screenshots/tambah-game.png) |
-| Form edit game | ![Form edit game](screenshots/edit-game.png) |
+| Daftar game | ![Daftar game](screenshots/daftarGame.png) |
+| Form tambah game | ![Form tambah game](screenshots/tambahGame.png) |
+| Form edit game | ![Form edit game](screenshots/editGame.png) |
 | Tampilan mobile 375px | ![Tampilan mobile 375px](screenshots/mobile.png) |
+
+Screenshot tambahan:
+
+| Tampilan | File |
+|---|---|
+| Beranda - bagian 2 | ![Beranda bagian 2](screenshots/beranda2.png) |
+| Beranda - bagian 3 | ![Beranda bagian 3](screenshots/beranda3.png) |
+| Beranda - bagian 4 | ![Beranda bagian 4](screenshots/beranda4.png) |
 
 ## Checklist Ketentuan
 
@@ -140,24 +148,6 @@ File berikut tidak ikut dipush karena sudah masuk `.gitignore`:
 - file backup, log, temporary, cache, archive lokal, private key, dan upload user
 
 File `database.sql` tetap ikut repository karena menjadi syarat pengumpulan database export.
-
-## Rekomendasi Commit
-
-Gunakan minimal 5 commit bermakna sebelum push ke GitHub.
-
-```bash
-git init
-git add .
-git commit -m "feat: initialize bitfolio project"
-git add .
-git commit -m "feat: add authentication pages"
-git add .
-git commit -m "feat: add game crud pages"
-git add .
-git commit -m "feat: add responsive styling and javascript validation"
-git add .
-git commit -m "docs: add readme and database export"
-```
 
 ## Video Demo
 
