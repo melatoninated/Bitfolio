@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Bitfolio logo mark</title>
+  <desc id="desc">Stacked game cards with controller face and bookmark.</desc>
+  <defs>
+    <linearGradient id="navy" x1="90" y1="70" x2="382" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#282F49"/>
+      <stop offset="1" stop-color="#16182F"/>
+    </linearGradient>
+    <linearGradient id="peach" x1="160" y1="80" x2="380" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD1BF"/>
+      <stop offset="1" stop-color="#FFA586"/>
+    </linearGradient>
+    <linearGradient id="red" x1="210" y1="130" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F42E3F"/>
+      <stop offset="1" stop-color="#B51A2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="transparent"/>
+  <g>
+    <rect x="131" y="82" width="254" height="314" rx="37" transform="rotate(-8 258 239)" fill="#16182F"/>
+    <rect x="153" y="95" width="254" height="314" rx="37" transform="rotate(3 280 252)" fill="url(#peach)"/>
+    <rect x="184" y="134" width="244" height="290" rx="36" fill="url(#red)"/>
+    <rect x="113" y="121" width="285" height="318" rx="42" fill="url(#navy)"/>
+    <path d="M168 121h53v103c0 8-9 12-15 6l-11-12c-3-3-7-3-10 0l-11 12c-6 6-15 2-15-6V130c0-5 4-9 9-9Z" fill="#F42E3F"/>
+    <path d="M168 285h-27c-8 0-14-6-14-14v-23c0-8 6-14 14-14h27v-27c0-8 6-14 14-14h23c8 0 14 6 14 14v27h27c8 0 14 6 14 14v23c0 8-6 14-14 14h-27v27c0 8-6 14-14 14h-23c-8 0-14-6-14-14v-27Z" fill="#FFA586"/>
+    <circle cx="310" cy="258" r="15" fill="#F42E3F"/>
+    <circle cx="343" cy="258" r="15" fill="#F42E3F"/>
+    <circle cx="326" cy="229" r="15" fill="#F42E3F"/>
+    <circle cx="326" cy="288" r="15" fill="#F42E3F"/>
+    <rect x="225" y="334" width="40" height="15" rx="8" fill="#384358"/>
+    <rect x="297" y="334" width="40" height="15" rx="8" fill="#384358"/>
+  </g>
+</svg>
